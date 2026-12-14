@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: morozhenko.ArcVault
+PackageVersion: 1.0.1
+InstallerType: inno
+Scope: machine
+Installers:
+- Architecture: x64
+  InstallerUrl: https://download.morozhenko.com/dist/ArcVault/windows/ArcVault-Setup-1.0.1-win-x64.exe
+  InstallerSha256: 9B9B882BCE5DEC921E48C6BE11DFC9FB323A06B393E8B8FC3547C53598FD6ECC
+ManifestType: installer
+ManifestVersion: 1.28.0
